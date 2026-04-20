@@ -1,0 +1,14 @@
+{
+  "name": "watchthemwork",
+  "version": "0.0.1",
+  "description": "Ireland Civic Intelligence Platform — Oireachtas + Lobbying + Interests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "node ingest.js",
+    "dashboard": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0"
+  }
+}

@@ -1,0 +1,21 @@
+node_modules/
+
+# SQLite database — rebuild via ingest scripts (see README)
+civic.db
+civic.db-shm
+civic.db-wal
+
+# Raw PDFs used only by the extraction scripts
+pdfs/
+
+# Tool-local state
+.claude/
+.DS_Store
+*.log
+
+# Local temp
+/tmp/
+
+# Local notes kept out of the public repo
+CLAUDE.md
+STATUS.md
